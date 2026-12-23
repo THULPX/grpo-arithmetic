@@ -4,7 +4,7 @@
 
 **混合 GRPO 达到 84.58%，略低于监督续训**。预热结束时准确率已经达到 84.17%。损失、可训练参数和训练步数同时变化，不能将全部收益归给 GRPO。
 
-[演示文稿](ppt/CV-B2_GRPO.pptx)　[原版与首轮](docs/baseline.md)　[逐次记录](benchmarks/v2/runs.csv)　[结果汇总](benchmarks/v2/summary.csv)　[依赖来源](sources.md)
+[演示文稿](ppt/grpo-arithmetic.pptx)　[原版与首轮](docs/baseline.md)　[逐次记录](benchmarks/v2/runs.csv)　[结果汇总](benchmarks/v2/summary.csv)　[依赖来源](sources.md)
 
 ## 方法
 
