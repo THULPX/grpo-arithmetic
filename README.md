@@ -2,9 +2,25 @@
 
 在 4 GB 显存下，用小型预训练语言模型比较不同后训练方法的算术表现。
 
-**混合 GRPO 达到 84.58%，略低于监督续训**。预热结束时准确率已经达到 84.17%。损失、可训练参数和训练步数同时变化，不能将全部收益归给 GRPO。
+同一套 **80 道单数字算术题、3 个训练种子**上，有序预热、监督续训和混合 GRPO 的单模型平均准确率分别为 **84.17%、85.42% 和 84.58%**。混合 GRPO 的三模型集成答对 **73/80 题**。
 
 [演示文稿](ppt/grpo-arithmetic.pptx)　[原版与首轮](docs/baseline.md)　[逐次记录](benchmarks/v2/runs.csv)　[结果汇总](benchmarks/v2/summary.csv)　[依赖来源](sources.md)
+
+## 结果图与实验示例
+
+![有序预热、监督续训、混合 GRPO 的单模型与集成表现](docs/images/accuracy-and-ensemble.png)
+
+单模型准确率按三个种子取平均。混合 GRPO 的三模型中位数集成答对 73/80 题，每题需要运行三个模型。
+
+![留出算式的正确值、预热与两个续训分支的实际输出](docs/images/held-out-question-examples.png)
+
+种子 42，按两种续训的答对组合分组举例。个别组只有一题，整体准确率以全部留出题为准。
+
+![两种续训的 KL 偏移和裁剪前梯度范数](docs/images/training-diagnostics.png)
+
+两种分支各续训 80 步，每 10 步分组，再对三个种子取平均。KL 的参照为有序预热后策略。
+
+[查看 13 页 PPT](ppt/grpo-arithmetic.pptx)。以上图片分别取自第 9、11、13 页。
 
 ## 方法
 
