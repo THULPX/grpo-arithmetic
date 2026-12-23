@@ -1,0 +1,10 @@
+numpy==1.26.4
+pandas==2.2.2
+torch==2.6.0
+transformers==4.49.0
+tokenizers==0.21.4
+huggingface-hub==0.29.3
+accelerate==1.4.0
+peft==0.14.0
+safetensors==0.8.0
+requests==2.34.2
